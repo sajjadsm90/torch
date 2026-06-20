@@ -1,0 +1,6 @@
+{
+  "name": "Torch",
+  "description": "A elegant and powerful flashlight featuring a stunning pulsing glow button, customizable strobe modes, and an SOS Morse code sender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
